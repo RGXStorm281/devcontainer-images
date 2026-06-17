@@ -36,3 +36,7 @@ For the script to work you will need the DevContainer CLI. On MacOS you can inst
 ```
 brew install devcontainer
 ```
+
+Alternatively (or on other systems) the Dev Containers VS Code Extension also provides a command to install the CLI:
+- Open the command palette (Ctrl/Cmd + Shift + P)
+- Select "Dev Containers: Install devcontainer CLI"
