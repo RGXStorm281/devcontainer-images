@@ -1,5 +1,5 @@
 # use the microsoft devcontainer image as base
-FROM mcr.microsoft.com/devcontainers/base:bullseye
+FROM mcr.microsoft.com/devcontainers/base:trixie
 
 # Copy your script into the image
 COPY post-create.sh /usr/local/bin/post-create.sh
