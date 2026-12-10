@@ -18,6 +18,7 @@ sudo apt-get install -y \
     texlive-lang-german \
     texlive-bibtex-extra \
     texlive-extra-utils \
+    texlive-publishers \
     biber \
     ghostscript \
     cm-super \
